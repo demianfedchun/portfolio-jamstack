@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formularz kontaktowy oraz linki do profili – Demian Fedchun.">
+  <title>Kontakt | Demian Fedchun</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Przejdź do treści głównej</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">DF<span>.dev</span></a>
+      <nav aria-label="Nawigacja główna">
+        <ul class="nav-list">
+          <li><a href="index.html">Start</a></li>
+          <li><a href="about.html">O mnie</a></li>
+          <li><a href="projects.html">Projekty</a></li>
+          <li><a href="contact.html" aria-current="page">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <p class="hero-tag">Współpraca i kontakt</p>
+        <h1>Skontaktuj się ze mną</h1>
+        <p class="hero-lead">
+          Masz pytania dotyczące projektów lub współpracy? Wypełnij poniższy formularz lub odwiedź mój profil na GitHubie.
+        </p>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="container contact-grid">
+        <form class="contact-form card" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+
+          <div class="form-group">
+            <label for="name">Imię i nazwisko</label>
+            <input type="text" id="name" name="name" required autocomplete="name" placeholder="Jan Kowalski">
+          </div>
+
+          <div class="form-group">
+            <label for="email">Adres e-mail</label>
+            <input type="email" id="email" name="email" required autocomplete="email" placeholder="jan@example.com">
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Temat wiadomości</label>
+            <input type="text" id="subject" name="subject" required placeholder="Zapytanie projektowe">
+          </div>
+
+          <div class="form-group">
+            <label for="message">Treść wiadomości</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Opisz krótko swoją wiadomość..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Wyślij wiadomość</button>
+        </form>
+
+        <aside class="card contact-info">
+          <h2>Bezpośrednie linki</h2>
+          <p>Repozytoria kodu i bieżące projekty techniczne:</p>
+          <ul class="skills-list">
+            <li><strong>GitHub:</strong> <a href="https://github.com/demianfedchun" target="_blank" rel="noopener noreferrer">github.com/demianfedchun</a></li>
+            <li><strong>Lokalizacja:</strong> Wrocław, Polska</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Demian Fedchun. Projekt zaliczeniowy – Tworzenie stron WWW.</p>
+    </div>
+  </footer>
+</body>
+</html>

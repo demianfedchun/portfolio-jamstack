@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wybrane projekty inżynierskie i realizacje techniczne – Demian Fedchun.">
+  <title>Projekty | Demian Fedchun</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Przejdź do treści głównej</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">DF<span>.dev</span></a>
+      <nav aria-label="Nawigacja główna">
+        <ul class="nav-list">
+          <li><a href="index.html">Start</a></li>
+          <li><a href="about.html">O mnie</a></li>
+          <li><a href="projects.html" aria-current="page">Projekty</a></li>
+          <li><a href="contact.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <p class="hero-tag">Case Studies</p>
+        <h1>Wybrane projekty</h1>
+        <p class="hero-lead">
+          Przegląd zrealizowanych aplikacji webowych, środowisk serwerowych oraz narzędzi automatyzujących.
+        </p>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="container">
+        <div class="cards-grid">
+          <article class="card project-card">
+            <span class="badge">Jamstack • HTML5 / CSS3</span>
+            <h2>Portfolio Inżynierskie (Cloudflare Pages)</h2>
+            <p>
+              Statyczna strona internetowa zbudowana w czystym HTML5 i CSS Grid bez frameworków JS. Pełna responsywność (360–1440 px), motyw ciemny oraz automatyczny potok CI/CD.
+            </p>
+            <p class="project-meta">Technologie: HTML5, CSS Grid, Cloudflare Pages</p>
+          </article>
+
+          <article class="card project-card">
+            <span class="badge">Cloud • Docker &amp; Webhooks</span>
+            <h2>System automatyzacji obsługi zapytań (n8n + PostgreSQL)</h2>
+            <p>
+              Skonteneryzowane środowisko automatyzujące rezerwacje i komunikację z klientami za pomocą webhooków API, bazy stanu PostgreSQL oraz tuneli Cloudflare Zero Trust.
+            </p>
+            <p class="project-meta">Technologie: Docker Compose, PostgreSQL, REST API, Cloudflare</p>
+          </article>
+
+          <article class="card project-card">
+            <span class="badge">Backend • Python OOP</span>
+            <h2>Kalkulator makroskładników i dawek insuliny</h2>
+            <p>
+              Obiektowa aplikacja konsolowa napisana w języku Python wspomagająca obliczanie wymienników węglowodanowych oraz zapotrzebowania na podstawie parametrów posiłku.
+            </p>
+            <p class="project-meta">Technologie: Python 3, OOP, Git</p>
+          </article>
+
+          <article class="card project-card">
+            <span class="badge">Infrastruktura • Sieci i Linux</span>
+            <h2>Laboratorium routingu i usług sieciowych</h2>
+            <p>
+              Projekt i konfiguracja topologii sieciowej z podziałem na podsieci IPv4/IPv6 oraz wdrożenie usług serwerowych w zwirtualizowanym środowisku Linux i Windows Server.
+            </p>
+            <p class="project-meta">Technologie: Linux, Windows Server, IPv4/IPv6, VirtualBox</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Demian Fedchun. Projekt zaliczeniowy – Tworzenie stron WWW.</p>
+    </div>
+  </footer>
+</body>
+</html>
