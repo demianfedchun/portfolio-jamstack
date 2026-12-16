@@ -27,7 +27,7 @@
   <main id="main-content">
     <section class="page-header">
       <div class="container">
-        <p class="hero-tag">Case Studies</p>
+        <p class="hero-tag">// case studies</p>
         <h1>Wybrane projekty</h1>
         <p class="hero-lead">
           Przegląd zrealizowanych aplikacji webowych, środowisk serwerowych oraz narzędzi automatyzujących.
@@ -35,43 +35,63 @@
       </div>
     </section>
 
-    <section class="content-section">
+    <section class="content-section projects-wrapper">
       <div class="container">
+        <fieldset class="filter-bar">
+          <legend class="sr-only">Filtruj projekty według kategorii</legend>
+          <label class="filter-btn">
+            <input type="radio" name="category" id="filter-all" checked>
+            <span>Wszystkie (4)</span>
+          </label>
+          <label class="filter-btn">
+            <input type="radio" name="category" id="filter-web">
+            <span>Web &amp; Jamstack</span>
+          </label>
+          <label class="filter-btn">
+            <input type="radio" name="category" id="filter-cloud">
+            <span>Cloud &amp; Sieci</span>
+          </label>
+          <label class="filter-btn">
+            <input type="radio" name="category" id="filter-backend">
+            <span>Backend &amp; API</span>
+          </label>
+        </fieldset>
+
         <div class="cards-grid">
-          <article class="card project-card">
-            <span class="badge">Jamstack • HTML5 / CSS3</span>
+          <article class="card project-card" data-category="web">
+            <span class="badge">Web &amp; Jamstack</span>
             <h2>Portfolio Inżynierskie (Cloudflare Pages)</h2>
             <p>
-              Statyczna strona internetowa zbudowana w czystym HTML5 i CSS Grid bez frameworków JS. Pełna responsywność (360–1440 px), motyw ciemny oraz automatyczny potok CI/CD.
+              Statyczna strona internetowa zbudowana w czystym HTML5 i CSS Grid bez frameworków JS. Pełna responsywność (360–1440 px), motyw ciemny oparty o Custom Properties oraz automatyczny potok CI/CD.
             </p>
-            <p class="project-meta">Technologie: HTML5, CSS Grid, Cloudflare Pages</p>
+            <p class="project-meta">Stos: HTML5, CSS Grid, :has(), Cloudflare Pages</p>
           </article>
 
-          <article class="card project-card">
-            <span class="badge">Cloud • Docker &amp; Webhooks</span>
-            <h2>System automatyzacji obsługi zapytań (n8n + PostgreSQL)</h2>
+          <article class="card project-card" data-category="backend">
+            <span class="badge">Backend &amp; API</span>
+            <h2>System automatyzacji rezerwacji (n8n + PostgreSQL)</h2>
             <p>
-              Skonteneryzowane środowisko automatyzujące rezerwacje i komunikację z klientami za pomocą webhooków API, bazy stanu PostgreSQL oraz tuneli Cloudflare Zero Trust.
+              Skonteneryzowane środowisko obsługujące zapytania klientów przez webhooki REST API, maszynę stanów w bazie PostgreSQL oraz powiadomienia administracyjne przez bota Telegram.
             </p>
-            <p class="project-meta">Technologie: Docker Compose, PostgreSQL, REST API, Cloudflare</p>
+            <p class="project-meta">Stos: Docker Compose, PostgreSQL, REST API, n8n</p>
           </article>
 
-          <article class="card project-card">
-            <span class="badge">Backend • Python OOP</span>
+          <article class="card project-card" data-category="backend">
+            <span class="badge">Backend &amp; API</span>
             <h2>Kalkulator makroskładników i dawek insuliny</h2>
             <p>
-              Obiektowa aplikacja konsolowa napisana w języku Python wspomagająca obliczanie wymienników węglowodanowych oraz zapotrzebowania na podstawie parametrów posiłku.
+              Obiektowa aplikacja napisana w języku Python wspomagająca obliczanie wymienników węglowodanowych oraz zapotrzebowania na podstawie parametrów posiłku i wskaźników użytkownika.
             </p>
-            <p class="project-meta">Technologie: Python 3, OOP, Git</p>
+            <p class="project-meta">Stos: Python 3, OOP, Walidacja danych</p>
           </article>
 
-          <article class="card project-card">
-            <span class="badge">Infrastruktura • Sieci i Linux</span>
-            <h2>Laboratorium routingu i usług sieciowych</h2>
+          <article class="card project-card" data-category="cloud">
+            <span class="badge">Cloud &amp; Sieci</span>
+            <h2>Laboratorium routingu i usług serwerowych</h2>
             <p>
-              Projekt i konfiguracja topologii sieciowej z podziałem na podsieci IPv4/IPv6 oraz wdrożenie usług serwerowych w zwirtualizowanym środowisku Linux i Windows Server.
+              Projekt topologii sieciowej z podziałem na podsieci IPv4/IPv6, konfiguracja trasowania statycznego oraz wdrożenie usług sieciowych w zwirtualizowanym środowisku Linux i Windows Server.
             </p>
-            <p class="project-meta">Technologie: Linux, Windows Server, IPv4/IPv6, VirtualBox</p>
+            <p class="project-meta">Stos: Linux, Windows Server, IPv4/IPv6, Cisco Packet Tracer</p>
           </article>
         </div>
       </div>
