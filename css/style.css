@@ -379,3 +379,7 @@ body {
 .projects-wrapper:has(#filter-backend:checked) .project-card:not([data-category="backend"]) {
   display: none;
 }
+
+.botcheck {
+  display: none;
+}
