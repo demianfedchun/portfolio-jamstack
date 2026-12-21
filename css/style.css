@@ -199,14 +199,14 @@ body {
 
 .cards-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
   gap: 1.25rem;
 }
 
 .about-grid,
 .contact-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
   gap: 1.5rem;
   align-items: start;
 }
@@ -269,6 +269,7 @@ body {
 .skills-list a {
   color: var(--accent);
   text-decoration: none;
+  overflow-wrap: anywhere;
 }
 
 .skills-list a:hover {
@@ -344,6 +345,7 @@ body {
 
 .filter-btn {
   cursor: pointer;
+  position: relative;
 }
 
 .filter-btn input {
